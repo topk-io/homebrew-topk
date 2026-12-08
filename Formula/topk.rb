@@ -1,26 +1,26 @@
 class Topk < Formula
   desc "Turn raw files into searchable knowledge"
   homepage "https://topk.io"
-  version "0.16.1"
+  version "0.17.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/topk-io/topk/releases/download/cli-v#{version}/topk-aarch64-apple-darwin.tar.gz"
-      sha256 "525799a2a7760e3968907f664774361a8c9c3bcd2719a0e006d7838603a483ab"
+      sha256 "1fdd5e65b3ea79bef4244921a844cf545787091fa0e2d3bc010268fc661d24eb"
     else
       url "https://github.com/topk-io/topk/releases/download/cli-v#{version}/topk-x86_64-apple-darwin.tar.gz"
-      sha256 "eaa33261b8d0b166a7d892240d9d52854146bf025cc3409c76f8593a952aa45d"
+      sha256 "33e87f40b754eeb246f63387a392340223c580cf8208030ace7a851941802720"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
       url "https://github.com/topk-io/topk/releases/download/cli-v#{version}/topk-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "7dd96d4fcb023c373a66f453f54bd4ba1f5b5aca0981658a5aaf23267329c9cf"
+      sha256 "16d85f7c08342bab57108684564d635fe713d4e7d683f76239c7ea4388d29c0f"
     else
       url "https://github.com/topk-io/topk/releases/download/cli-v#{version}/topk-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "2ba7634e200ff3b59065e3e84b97c1dfe5eae0d9033982d8db88167df4010b8a"
+      sha256 "cb3df0721c04880d43e8289106f9b3348eb142e51334b85c868d8fb4e9a29003"
     end
   end
 
